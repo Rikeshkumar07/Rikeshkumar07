@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Rikesh Kumar 👋
 
-<!--
-**Rikeshkumar07/Rikeshkumar07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year **B.Tech Electronics & Communication Engineering (ECE '27)** student focused on **Embedded Systems, IoT, and VLSI / RTL Design**. I enjoy bridging hardware and software—from microcontroller prototyping and real-time sensor networks to digital logic design.
 
-Here are some ideas to get you started:
+### 🔧 Tech Stack & Tools
+- **Languages:** C, C++, Python, Verilog
+- **Hardware & Embedded:** ESP32, Arduino, Sensors & Actuators, UART / I2C / SPI
+- **Networking & Simulation:** Cisco Packet Tracer, TCP/IP, MATLAB
+- **Tools & Platforms:** Git, GitHub, Linux, Blynk IoT
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently Working On
+- Building end-to-end IoT prototypes with cloud dashboards and real-time mobile alerts
+- Practicing RTL design and digital verification in Verilog
+- Preparing for core electronics, embedded software, and VLSI fresher roles
+
+### 📫 Connect With Me
+- **LinkedIn:** [linkedin.com/in/rikesh-kumar-302948276](https://www.linkedin.com/in/rikesh-kumar-302948276)
+- **Location:** New Delhi, India
